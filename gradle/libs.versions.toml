@@ -1,6 +1,6 @@
 [versions]
-agp = "9.4.1"
-kotlin = "2.4.20"
+agp = "9.5.3"
+kotlin = "2.5.0"
 timber = "5.0.1"
 slf4j = "2.0.13"
 logback = "1.5.6"
